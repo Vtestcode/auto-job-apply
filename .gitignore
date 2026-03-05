@@ -1,0 +1,7 @@
+__pycache__
+.venv
+src
+application.log
+Job apply.code-workspace
+data.yaml
+config.yaml
