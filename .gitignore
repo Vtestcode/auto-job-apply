@@ -1,2 +1,26 @@
-data.yaml
+# Local config and personal data
 config.yaml
+data.yaml
+
+# Python cache and build artifacts
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+coverage.xml
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime logs and debug output
+*.log
+application.log
+src/login_debug/
+
+# Session/runtime state
+src/dice_cookies.pkl
