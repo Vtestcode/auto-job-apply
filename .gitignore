@@ -19,6 +19,7 @@ env/
 
 # Runtime logs and debug output
 *.log
+*.log.*
 application.log
 src/login_debug/
 
